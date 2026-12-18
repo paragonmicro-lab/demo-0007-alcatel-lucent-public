@@ -53,7 +53,7 @@ ALLOW = (
     "show interfaces counters errors",
     "show fan",
     "show temperature",
-    "show power-supply",
+    "show powersupply",
     "show ntp status",
     "show ip interface",
     "show auto-fabric config",
@@ -184,6 +184,8 @@ def cmd_snapshot(a):
     with open(os.path.join(a.out, "snapshot.json"), "w") as f:
         json.dump(meta, f, indent=2)
     print("snapshot: %d captured, %d failed -> %s" % (len(index), len(failed), a.out))
+    for f in failed:   # allow-listed command + diag code only (Session.show never echoes the device's error body)
+        print("snapshot: FAILED [%s] %s" % (f["cmd"], f["error"]))
     return 0 if not failed else 4
 
 
