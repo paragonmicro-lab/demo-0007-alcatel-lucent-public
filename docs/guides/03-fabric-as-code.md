@@ -60,7 +60,7 @@ names the line. The next apply puts it back.
 ## 3.5 Performance and features
 
 From the snapshot: `show interfaces counters` and `counters errors`, LACP partners in `show linkagg port`, `show fan`,
-`show temperature`, `show power-supply`, `show ntp status`. The same data feeds the lab's health dashboard.
+`show temperature`, `show powersupply`, `show ntp status`. The same data feeds the lab's health dashboard.
 
 !!! question "Think about it"
     Why does the pipeline never delete a line it doesn't know about, but only report it?

@@ -22,7 +22,7 @@ Configuration state
   show configuration status            is the running configuration saved
 
 Hardware and services
-  show chassis | show hardware-info | show fan | show temperature | show power-supply
+  show chassis | show hardware-info | show fan | show temperature | show powersupply
   show ntp status                      time sync
   show microcode                       software version
 
