@@ -10,7 +10,7 @@
       
       
       
-        <link rel="canonical" href="https://paragonmicro-lab.github.io/demo-0007-alcatel-lucent-public/guides/04-omnivista-cirrus.html">
+        <link rel="canonical" href="https://paragonmicro-lab.github.io/demo-0007-alcatel-lucent-public/guides/04-omnivista-2500.html">
       
       
         <link rel="prev" href="03-fabric-as-code.html">
@@ -24,7 +24,7 @@
     
     
       
-        <title>Lab 4: OmniVista Cirrus, the SaaS view (coming soon) - Alcatel-Lucent HA switching: student guide</title>
+        <title>Lab 4: OmniVista 2500, the management view (coming soon) - Alcatel-Lucent HA switching: student guide</title>
       
     
     
@@ -80,7 +80,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#lab-4-omnivista-cirrus-the-saas-view-coming-soon" class="md-skip">
+        <a href="#lab-4-omnivista-2500-the-management-view-coming-soon" class="md-skip">
           Skip to content
         </a>
       
@@ -115,7 +115,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Lab 4: OmniVista Cirrus, the SaaS view (coming soon)
+              Lab 4: OmniVista 2500, the management view (coming soon)
             
           </span>
         </div>
@@ -412,18 +412,18 @@
           
   
   <span class="md-ellipsis">
-    Lab 4: OmniVista Cirrus (coming soon)
+    Lab 4: OmniVista 2500 (coming soon)
   </span>
   
 
           <span class="md-nav__icon md-icon"></span>
         </label>
       
-      <a href="04-omnivista-cirrus.html" class="md-nav__link md-nav__link--active">
+      <a href="04-omnivista-2500.html" class="md-nav__link md-nav__link--active">
         
   
   <span class="md-ellipsis">
-    Lab 4: OmniVista Cirrus (coming soon)
+    Lab 4: OmniVista 2500 (coming soon)
   </span>
   
 
@@ -777,26 +777,26 @@
                   
 
 
-<h1 id="lab-4-omnivista-cirrus-the-saas-view-coming-soon">Lab 4: OmniVista Cirrus, the SaaS view <em>(coming soon)</em><a class="headerlink" href="#lab-4-omnivista-cirrus-the-saas-view-coming-soon" title="Permanent link">&para;</a></h1>
+<h1 id="lab-4-omnivista-2500-the-management-view-coming-soon">Lab 4: OmniVista 2500, the management view <em>(coming soon)</em><a class="headerlink" href="#lab-4-omnivista-2500-the-management-view-coming-soon" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p><strong>Version 0.2.0 · draft · 2026-11-18</strong> · class/guides/04-omnivista-cirrus.md</p>
+<p><strong>Version 0.3.0 · draft · 2026-12-31</strong> · class/guides/04-omnivista-2500.md</p>
 </blockquote>
 <div class="admonition warning">
 <p class="admonition-title">Not available yet</p>
 <p>This lab is being built. Your instructor will tell you if it is part of your class.</p>
 </div>
 <h2 id="what-you-will-learn">What you will learn<a class="headerlink" href="#what-you-will-learn" title="Permanent link">&para;</a></h2>
-<p>How the same switches look through <strong>OmniVista Cirrus</strong>, ALE's cloud network management service. You sign in with your class
-Microsoft account and get the <strong>Viewer</strong> role: you can see everything and change nothing.</p>
+<p>How the same switches look through <strong>OmniVista 2500</strong>, ALE's network management system, running in our own lab. You sign in with your class
+Microsoft account and get a <strong>read-only</strong> role: you can see everything and change nothing.</p>
 <p><strong>Time:</strong> 20 minutes · <strong>Before you start:</strong> <a href="03-fabric-as-code.html">Lab 3</a> done</p>
 <h2 id="how-the-lab-is-set-up-for-this-lab">How the lab is set up for this lab<a class="headerlink" href="#how-the-lab-is-set-up-for-this-lab" title="Permanent link">&para;</a></h2>
-<p>Your class group in Microsoft Entra maps to a Cirrus role at sign-in (single sign-on, SAML). Nobody hands out a Cirrus password.
-The switches connect out to Cirrus through their own cloud agent. <a href="lab-diagram.html">Lab diagram</a>.</p>
-<!-- 🎬 video slot 04-omnivista-cirrus: sign in with Microsoft, inventory, topology, health, a refused change -->
-<video controls preload="metadata" playsinline width="100%" poster="img/04-omnivista-cirrus.jpg">
-  <source src="img/04-omnivista-cirrus.mp4" type="video/mp4">Your browser does not play this video.
+<p>Your class group in Microsoft Entra maps to a read-only OmniVista role at sign-in (through the lab's directory gateway).
+OmniVista reads the switches over SNMPv3 with a read-only account. <a href="lab-diagram.html">Lab diagram</a>.</p>
+<!-- 🎬 video slot 04-omnivista-2500: sign in with Microsoft, inventory, topology, health, a refused change -->
+<video controls preload="metadata" playsinline width="100%" poster="img/04-omnivista-2500.jpg">
+  <source src="img/04-omnivista-2500.mp4" type="video/mp4">Your browser does not play this video.
 </video>
-<p><sub>🎬 <em>Lab 4: OmniVista Cirrus. Watch it, then follow the same steps below.</em></sub></p>
+<p><sub>🎬 <em>Lab 4: OmniVista 2500. Watch it, then follow the same steps below.</em></sub></p>
 <hr />
 <h2 id="41-sign-in-with-microsoft">4.1 Sign in with Microsoft<a class="headerlink" href="#41-sign-in-with-microsoft" title="Permanent link">&para;</a></h2>
 <h2 id="42-inventory-and-topology">4.2 Inventory and topology<a class="headerlink" href="#42-inventory-and-topology" title="Permanent link">&para;</a></h2>
@@ -810,8 +810,7 @@ The switches connect out to Cirrus through their own cloud agent. <a href="lab-d
 <p>You have signed in, found both chassis, and seen a change refused.</p>
 </div>
 <h2 id="thank-you">Thank you<a class="headerlink" href="#thank-you" title="Permanent link">&para;</a></h2>
-<p>OmniVista Cirrus: <a href="https://docs.ovcirrus.com/ov/getting-started">getting started</a> ·
-<a href="https://docs.ovcirrus.com/ov/single-sign-on-settings">single sign-on settings</a> · <a href="https://docs.ovcirrus.com/ov/quick-start-guide">API quick start</a>.</p>
+<p>That was the last lab. Ask your instructor for anything you want to see again.</p>
 
 
 
