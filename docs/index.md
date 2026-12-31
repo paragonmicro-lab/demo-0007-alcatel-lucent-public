@@ -49,7 +49,7 @@ The [student guide](student-guide.md) explains how the class works and lists the
 - Read the health of a two-chassis OmniSwitch **Virtual Chassis**: who is master, whether the stack links are up, whether both chassis agree
 - Follow each HA build step twice: **at the console**, then **as code** that a pipeline applies and checks
 - See how a fabric is run **as code**: plan, apply, read-back, drift, and why nothing is ever changed by hand
-- *(coming soon)* Review the same switches in **OmniVista Cirrus**, ALE's cloud management service, signed in with your Microsoft account
+- *(coming soon)* Review the same switches in **OmniVista 2500**, ALE's network management system, signed in with your Microsoft account
 
 ## What you need
 

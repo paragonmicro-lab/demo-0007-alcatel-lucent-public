@@ -74,7 +74,7 @@ nav:
       - "Lab 1: Tour a live HA fabric": guides/01-tour-the-fabric.md
       - "Lab 2: Build it by hand, then as code": guides/02-ui-versus-code.md
       - "Lab 3: Run the fabric as code": guides/03-fabric-as-code.md
-      - "Lab 4: OmniVista Cirrus (coming soon)": guides/04-omnivista-cirrus.md
+      - "Lab 4: OmniVista 2500 (coming soon)": guides/04-omnivista-2500.md
   - "Downloads": downloads.md
   - "Get help": help.md
   - "Reference":

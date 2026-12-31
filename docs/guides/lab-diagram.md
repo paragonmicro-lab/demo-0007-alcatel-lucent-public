@@ -23,8 +23,8 @@ flowchart TB
   NETPIPE["Lab network pipeline<br/>plan · apply · read back · drift"] -- "the only writer" --> LIVE
   DEMOPIPE["This demo's pipeline<br/>read-only snapshot"] -. "show commands only" .-> LIVE
   DEMOPIPE -- "build · reset" --> SBX
-  CIRRUS["OmniVista Cirrus (coming soon)<br/>Viewer via Microsoft sign-in"] -. "read-only view" .-> SBX
-  YOU(["You"]) --> CIRRUS
+  OV["OmniVista 2500 (coming soon)<br/>read-only via Microsoft sign-in"] -. "read-only view" .-> SBX
+  YOU(["You"]) --> OV
   YOU -. "watch the instructor" .-> DEMOPIPE
 ```
 
@@ -32,4 +32,4 @@ flowchart TB
 |---|---|
 | Live fabric | only the lab's network pipeline, after review |
 | Sandbox pair | this demo's pipeline, the instructor, and you during Lab 2 |
-| OmniVista Cirrus | Viewer for you, Admin for the instructor |
+| OmniVista 2500 | read-only for you, admin for the instructor |

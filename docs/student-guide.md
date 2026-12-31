@@ -16,7 +16,7 @@ Everything in this class is **read-only**. The switch you study is a working pro
 | The live switch | your instructor shows it on screen, read-only |
 | Its state at the start of class | your instructor shows this booking's snapshot, captured read-only when the class was set up |
 | The code that builds and runs it | shown on screen and on these pages |
-| OmniVista Cirrus *(coming soon)* | your class login, through Microsoft sign-in, as a **Viewer** |
+| OmniVista 2500 *(coming soon)* | your class login, through Microsoft sign-in, **read-only** |
 
 You never type a password into this site, and this site never shows one.
 
@@ -30,7 +30,7 @@ flowchart LR
   S1["Server"] -- "LACP leg 1" --> C1
   S1 -- "LACP leg 2" --> C2
   Git["Code in git"] -- "plan / apply / read back" --> VC
-  Cirrus["OmniVista Cirrus (coming soon)"] -. "read-only view" .-> VC
+  OV["OmniVista 2500 (coming soon)"] -. "read-only view" .-> VC
 ```
 
 Every server connects with **one cable to each chassis**, bundled with LACP. Lose a cable, a chassis or a stack link, and every
@@ -44,7 +44,7 @@ server still has a path.
 | 1 | [Tour a live HA fabric](guides/01-tour-the-fabric.md) | 25 min |
 | 2 | [Build it by hand, then as code](guides/02-ui-versus-code.md) | 40 min |
 | 3 | [Run the fabric as code](guides/03-fabric-as-code.md) | 30 min |
-| 4 | [OmniVista Cirrus: the SaaS view](guides/04-omnivista-cirrus.md) *(coming soon)* | 20 min |
+| 4 | [OmniVista 2500: the management view](guides/04-omnivista-2500.md) *(coming soon)* | 20 min |
 
 **Reference, open beside every lab:** [Lab S: how this lab was built](guides/setup-how-the-lab-is-built.md) (every step at the console
 and as code) · [Toolkit](guides/toolkit.md) (commands, snapshot, code) · [Lab diagram](guides/lab-diagram.md). Every lab page opens with a
